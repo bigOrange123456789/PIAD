@@ -59,18 +59,30 @@ source activate denver
 
 ### ▶️ 2. Run video decomposition
 
-<!-- (1)Experiment based on PIAD method: -->
+Experiment based on PIAD method:
 
 ```bash
 python -m nir.inference
 ```
 
-<!-- (2)Ablation experiment:
-```bash
-?????
-``` -->
+### ▶️ 3. Ablation experiment
 
-### 📊 3. Evaluate the results
+
+```bash
+python -m nir.inference without_SPI
+python -m nir.inference without_DCA
+
+python -m nir.inference without_Fluid
+python -m nir.inference without_Soft
+
+python -m nir.inference without_DynPrior
+python -m nir.inference without_LogMSE
+
+python -m nir.inference without_FastUpdate
+python -m nir.inference without_Smooth-a
+```
+
+### 📊 4. Evaluate the results
 
 ```bash
 python -m analysis.ana3
@@ -78,9 +90,10 @@ python -m analysis.ana3
 
 <!-- python test.py -->
 
-<!-- #### 5. My experimental results
+#### 5. Experimental results
 
-[[Xunlei Drive](????)].    -->
+This is the vascular segmentation result used to calculate various indicators in the paper:
+[[ExperimentalResults](https://pan.xunlei.com/s/VP7v0f6r0EnUhyrlt8WOpETSA1?pwd=2ed7)].   
 
 ## 🧱 Baseline
 
