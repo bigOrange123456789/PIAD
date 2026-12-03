@@ -1,92 +1,187 @@
-# PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos (AAAI 2027)
+<h1 align="center">PIAD</h1>
+
+<p align="center">
+  <strong>Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers<br>
+  in X-ray Coronary Angiography Videos</strong><br>
+  <em>AAAI 2027</em>
+</p>
 
 <!-- [**📖 Paper**]((https://ieeexplore.ieee.org/document/11488688)) -->
 
-Shuang Liang<sup>1</sup> Zhicheng Liu<sup>1</sup> Chunyi Yang<sup>1</sup> Tianliang Yao<sup>2</sup> Yu Wang<sup>1</sup> Peng Qi<sup>2,3✉</sup>
+<p align="center">
+  Shuang Liang<sup>1</sup> · Zhicheng Liu<sup>1</sup> · Chunyi Yang<sup>1</sup> ·
+  Tianliang Yao<sup>2</sup> · Yu Wang<sup>1</sup> · Peng Qi<sup>2,3✉</sup>
+</p>
 
+<p align="center">
+  <a href="#overview">Overview</a> ·
+  <a href="#downloads">Downloads</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#contact">Contact</a>
+</p>
 
-<sup>1</sup>School of Computer Science and Technology, Tongji University, Shanghai 200092, China; &emsp; 
+<details>
+<summary>Author affiliations</summary>
 
-<sup>2</sup>Department of Control Science and Engineering, College of Electronics and Information Engineering, and the Shanghai Institute of Intelligent Science and Technology, Tongji University, Shanghai 200092, China; &emsp; 
+1. School of Computer Science and Technology, Tongji University, Shanghai 200092, China.
+2. Department of Control Science and Engineering, College of Electronics and Information Engineering, and the Shanghai Institute of Intelligent Science and Technology, Tongji University, Shanghai 200092, China.
+3. State Key Laboratory of Cardiovascular Diseases and Medical Innovation Center, Shanghai East Hospital, School of Medicine, Tongji University, Shanghai 200092, China.
 
-<sup>3</sup>State Key Laboratory of Cardiovascular Diseases and Medical Innovation Center, Shanghai East Hospital, School of Medicine, Tongji University 200092, Shanghai, China. &emsp; 
+✉ Peng Qi is the corresponding author.
 
+</details>
 
-<sup>✉</sup> Corresponding Author. 
+## Overview
 
-In this paper, we propose Prior-Internalized Adaptive Decomposition (PIAD), which first factorizes XCA dynamics into rigid, soft, and fluid components through Rigid–Soft–Fluid decomposition (RSF), aligning the decomposition with the underlying physical processes.
+PIAD uses **Rigid–Soft–Fluid (RSF) decomposition** to separate motion in X-ray coronary angiography videos into three components. The rigid, soft, and fluid layers each represent a distinct physical process.
+
+## Downloads
+
+| Resource | Download | Access code | Reference |
+| --- | --- | :---: | --- |
+| X-ray coronary angiography video dataset | [`xca_dataset.zip`](https://pan.xunlei.com/s/VP7tq5Vf2n6K6zbeJJ3tLRdEA1?pwd=mc7k) | `mc7k` | [DeNVeR](https://ieeexplore.ieee.org/abstract/document/11094108) |
+| Segmentation model weights | [`models_config.zip`](https://pan.xunlei.com/s/VP7tpzfzd75aqaRkhc1fJEtWA1?pwd=er5v) | `er5v` | [SSCVS](https://ieeexplore.ieee.org/abstract/document/11488688) |
+
+Place both archives in `./../DeNVeR_in` relative to the repository root and extract them there.
+
 ## Usage
 
-#### 1. Download video dataset and the parameters of the segmentation model.
+### 1. Set up the Conda environment
 
-(1) Dataset
-Video dataset can be down from here. [[xca_dataset.zip](https://pan.xunlei.com/s/VP7tq5Vf2n6K6zbeJJ3tLRdEA1?pwd=mc7k)].   
-For detailed information on this dataset, please refer to the [[Denver](https://ieeexplore.ieee.org/abstract/document/11094108)] paper.
+The experiments used an NVIDIA RTX 3090. PIAD also supports parallel execution on multiple GPUs.
 
-(2) Segmentation model
-The parameters of the segmentation model can be down from here. [[models_config.zip](https://pan.xunlei.com/s/VP7tpzfzd75aqaRkhc1fJEtWA1?pwd=er5v)].  
-The detailed information of this segmentation model can be found in the [[SSCVS](https://ieeexplore.ieee.org/abstract/document/11488688)] paper. 
-
-(3) Decompression
-The downloaded files "xca_dataset.zip" and "models_config.zip" should be placed in the path "./../DeNVeR_in" and decompressed.
-
-#### 2. Create a conda environment and activate it
-
-The graphics card model used in this project is RTX 3090 and supports multiple graphics cards in parallel.
 ```bash
 conda create --file environment.yml
 source activate denver
 ```
 
-#### 3. Start the video decomposition program
+### 2. Run video decomposition
 
 <!-- (1)Experiment based on PIAD method: -->
+
 ```bash
 python -m nir.inference
 ```
-
 
 <!-- (2)Ablation experiment:
 ```bash
 ?????
 ``` -->
 
-
-#### 4. Evaluation scripts
+### 3. Evaluate the results
 
 ```bash
 python -m analysis.ana3
 ```
+
 <!-- python test.py -->
 
 <!-- #### 5. My experimental results
 
 [[Xunlei Drive](????)].    -->
 
+## Baseline
 
-## Future Work
+PIAD uses [*DeNVeR: Deformable Neural Vessel Representations for Unsupervised Video Vessel Segmentation*](https://ieeexplore.ieee.org/abstract/document/11094108) (CVPR 2025) as its baseline.
 
--PIAD will be continuously updated.
+## Future work
+
+We will continue to update PIAD.
 
 ## Contact
 
-Thanks for your attention!
-If you have any suggestion or question, you can leave a message here or contact us directly:
-- 2814255951@qq.com
-- 2411497@tongji.edu.cn
+For questions or suggestions, email **Tianliang Yao** at [tlyao@link.cuhk.edu.hk](mailto:tlyao@link.cuhk.edu.hk).
 
-<!-- ## 📜Citation
-If you find this work helpful for your project, please consider citing our paper.
+You can also reach the team at [2814255951@qq.com](mailto:2814255951@qq.com) or [2411497@tongji.edu.cn](mailto:2411497@tongji.edu.cn).
+
+## Cite PIAD
+
+If you use PIAD in your research, please cite our AAAI 2027 paper.
+
+```bibtex
+@inproceedings{liang2027piad,
+  author    = {Liang, Shuang and Liu, Zhicheng and Yang, Chunyi and
+               Yao, Tianliang and Wang, Yu and Qi, Peng},
+  title     = {{PIAD}: Prior-Internalized Adaptive Decomposition of Motion-Semantic
+               Layers in {X-ray} Coronary Angiography Videos},
+  booktitle = {Proceedings of the {AAAI} Conference on Artificial Intelligence},
+  year      = {2027}
+}
 ```
+
+## Related publications in this series
+
+### Coronary vessel segmentation
+
+[Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning](https://ieeexplore.ieee.org/document/11488688)  
+Shuang Liang et al. · *IEEE Journal of Biomedical and Health Informatics* · 2026, early access, pp. 1–11.
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{liang2026sscvs,
+  author    = {Liang, Shuang and Liu, Zhicheng and Liu, Guangyuan and
+               Yao, Tianliang and Yang, Chunyi and Qi, Peng},
+  title     = {Self-Supervised {X-Ray} Coronary Angiography Segmentation with
+               Vessel-Aware Synthesis Learning},
+  journal   = {IEEE Journal of Biomedical and Health Informatics},
+  year      = {2026},
+  pages     = {1--11},
+  doi       = {10.1109/JBHI.2026.3685986},
+  note      = {Early access}
+}
 ```
-???? -->
 
+</details>
 
+### Image-guided robotic catheterization
 
-<!-- This is our paper:
-["PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos", Accepted by AAAI 2027](????) 
--->
+[Hierarchical Learning Framework for Task-Level Autonomous Intraoperative Image-Guided Robotic Catheterization With In Vivo Validation](https://doi.org/10.1109/TRO.2026.3747246)  
+Tianliang Yao et al. · *IEEE Transactions on Robotics* · 2026, vol. 42, pp. 4320–4339.
 
-This is our baseline work:
-["Denver: Deformable neural vessel representations for unsupervised video vessel segmentation", Accepted by CVPR 2025](https://ieeexplore.ieee.org/abstract/document/11094108)
+<details>
+<summary>BibTeX</summary>
 
+```bibtex
+@article{yao2026catheterization,
+  author    = {Yao, Tianliang and Liu, Dong and Liu, Tao and
+               Lu, Bo and Yuan, Yixuan and Seneviratne, Lakmal and
+               Althoefer, Kaspar and Dai, Jian S. and Qi, Peng},
+  title     = {Hierarchical Learning Framework for Task-Level Autonomous
+               Intraoperative Image-Guided Robotic Catheterization With In Vivo
+               Validation},
+  journal   = {IEEE Transactions on Robotics},
+  year      = {2026},
+  volume    = {42},
+  pages     = {4320--4339},
+  doi       = {10.1109/TRO.2026.3747246}
+}
+```
+
+</details>
+
+### Embodied intelligence in endovascular robotics
+
+[Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions](https://doi.org/10.1109/RBME.2025.3641383)  
+Tianliang Yao et al. · *IEEE Reviews in Biomedical Engineering* · 2026, vol. 19, pp. 248–266.
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{yao2026embodied,
+  author    = {Yao, Tianliang and Lu, Bo and Kowarschik, Markus and
+               Yuan, Yixuan and Zhao, Hubin and Ourselin, Sebastien and
+               Althoefer, Kaspar and Ge, Junbo and Qi, Peng},
+  title     = {Advancing Embodied Intelligence in Robotic-Assisted Endovascular
+               Procedures: A Systematic Review of {AI} Solutions},
+  journal   = {IEEE Reviews in Biomedical Engineering},
+  year      = {2026},
+  volume    = {19},
+  pages     = {248--266},
+  doi       = {10.1109/RBME.2025.3641383}
+}
+```
+
+</details>
