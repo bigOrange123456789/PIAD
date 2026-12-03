@@ -78,12 +78,14 @@ If you have any suggestion or question, you can leave a message here or contact 
 <!-- ## 📜Citation
 If you find this work helpful for your project, please consider citing our paper.
 ```
+```
 ???? -->
 
-```
+
 
 <!-- This is our paper:
-["PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos", Accepted by AAAI 2027](????) -->
+["PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos", Accepted by AAAI 2027](????) 
+-->
 
 This is our baseline work:
 ["Denver: Deformable neural vessel representations for unsupervised video vessel segmentation", Accepted by CVPR 2025](https://ieeexplore.ieee.org/abstract/document/11094108)
