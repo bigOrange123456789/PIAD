@@ -1,8 +1,14 @@
 <h1 align="center">
-  PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography&nbsp;Videos
+  🫀 PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography&nbsp;Videos
 </h1>
 
-<p align="center"><strong>AAAI 2027 · Research code</strong></p>
+<p align="center"><strong>🎉 AAAI 2027 · Research code</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AAAI-2027-blue" alt="AAAI 2027">
+  <a href="https://ieeexplore.ieee.org/abstract/document/11094108"><img src="https://img.shields.io/badge/Baseline-DeNVeR%20(CVPR%202025)-green" alt="Baseline"></a>
+  <a href="https://ieeexplore.ieee.org/document/11488688"><img src="https://img.shields.io/badge/Segmentation-SSCVS%20(JBHI)-orange" alt="SSCVS"></a>
+</p>
 
 <p align="center">
   Shuang Liang<sup>1</sup> · Zhicheng Liu<sup>1</sup> · Chunyi Yang<sup>1</sup> ·
@@ -10,16 +16,16 @@
 </p>
 
 <p align="center">
-  <a href="#overview">Overview</a> ·
-  <a href="#downloads">Downloads</a> ·
-  <a href="#usage">Usage</a> ·
-  <a href="#cite-piad">Cite PIAD</a> ·
-  <a href="#related-publications-in-this-series">Related papers</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#-overview">🔍 Overview</a> ·
+  <a href="#-downloads">📦 Downloads</a> ·
+  <a href="#-usage">🚀 Usage</a> ·
+  <a href="#-cite-piad">📜 Cite PIAD</a> ·
+  <a href="#-related-publications-in-this-series">📚 Related papers</a> ·
+  <a href="#-contact">📬 Contact</a>
 </p>
 
 <details>
-<summary>Author affiliations</summary>
+<summary>🏛️ Author affiliations</summary>
 
 1. School of Computer Science and Technology, Tongji University, Shanghai 200092, China.
 2. Department of Control Science and Engineering, College of Electronic and Information Engineering, and Shanghai Institute of Intelligent Science and Technology, Tongji University, Shanghai 200092, China.
@@ -29,31 +35,31 @@
 
 </details>
 
-## Overview
+## 🔍 Overview
 
 PIAD uses **Rigid–Soft–Fluid (RSF) decomposition** to separate motion in X-ray coronary angiography videos into three components. The rigid, soft, and fluid layers each represent a distinct physical process.
 
-## Downloads
+## 📦 Downloads
 
 | Resource | Download | Access code | Reference |
 | --- | --- | :---: | --- |
-| X-ray coronary angiography video dataset | [`xca_dataset.zip`](https://pan.xunlei.com/s/VP7tq5Vf2n6K6zbeJJ3tLRdEA1?pwd=mc7k) | `mc7k` | [DeNVeR](https://ieeexplore.ieee.org/abstract/document/11094108) |
-| Segmentation model weights | [`models_config.zip`](https://pan.xunlei.com/s/VP7tpzfzd75aqaRkhc1fJEtWA1?pwd=er5v) | `er5v` | [SSCVS](https://ieeexplore.ieee.org/abstract/document/11488688) |
+| 🎞️ X-ray coronary angiography video dataset | [`xca_dataset.zip`](https://pan.xunlei.com/s/VP7tq5Vf2n6K6zbeJJ3tLRdEA1?pwd=mc7k) | `mc7k` | [DeNVeR](https://ieeexplore.ieee.org/abstract/document/11094108) |
+| 🧩 Segmentation model weights | [`models_config.zip`](https://pan.xunlei.com/s/VP7tpzfzd75aqaRkhc1fJEtWA1?pwd=er5v) | `er5v` | [SSCVS](https://ieeexplore.ieee.org/abstract/document/11488688) |
 
-Place both archives in `./../DeNVeR_in` relative to the repository root and extract them there.
+📁 Place both archives in `./../DeNVeR_in` relative to the repository root and extract them there.
 
-## Usage
+## 🚀 Usage
 
-### 1. Set up the Conda environment
+### ⚙️ 1. Set up the Conda environment
 
-The experiments used an NVIDIA RTX 3090. PIAD also supports parallel execution on multiple GPUs.
+🖥️ The experiments used an NVIDIA RTX 3090. PIAD also supports parallel execution on multiple GPUs.
 
 ```bash
 conda create --file environment.yml
 source activate denver
 ```
 
-### 2. Run video decomposition
+### ▶️ 2. Run video decomposition
 
 <!-- (1)Experiment based on PIAD method: -->
 
@@ -66,7 +72,7 @@ python -m nir.inference
 ?????
 ``` -->
 
-### 3. Evaluate the results
+### 📊 3. Evaluate the results
 
 ```bash
 python -m analysis.ana3
@@ -78,21 +84,19 @@ python -m analysis.ana3
 
 [[Xunlei Drive](????)].    -->
 
-## Baseline
+## 🧱 Baseline
 
 PIAD uses [*DeNVeR: Deformable Neural Vessel Representations for Unsupervised Video Vessel Segmentation*](https://ieeexplore.ieee.org/abstract/document/11094108) (CVPR 2025) as its baseline.
 
-## Future work
+## 📬 Contact
 
-We will continue to update PIAD.
+If you are interested in our work, please feel free to contact us:
 
-## Contact
+- 📧 [tlyao@link.cuhk.edu.hk](mailto:tlyao@link.cuhk.edu.hk)
+- 📧 [2814255951@qq.com](mailto:2814255951@qq.com)
+- 📧 [2411497@tongji.edu.cn](mailto:2411497@tongji.edu.cn)
 
-For questions or suggestions, email **Tianliang Yao** at [tlyao@link.cuhk.edu.hk](mailto:tlyao@link.cuhk.edu.hk).
-
-You can also reach the team at [2814255951@qq.com](mailto:2814255951@qq.com) or [2411497@tongji.edu.cn](mailto:2411497@tongji.edu.cn).
-
-## Cite PIAD
+## 📜 Cite PIAD
 
 If you use PIAD in your research, please cite our AAAI 2027 paper.
 
@@ -107,15 +111,15 @@ If you use PIAD in your research, please cite our AAAI 2027 paper.
 }
 ```
 
-## Related publications in this series
+## 📚 Related publications in this series
 
-### Coronary vessel segmentation
+### 🩻 Coronary vessel segmentation
 
 [Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning](https://ieeexplore.ieee.org/document/11488688)  
-*IEEE Journal of Biomedical and Health Informatics*
+📰 *IEEE Journal of Biomedical and Health Informatics*
 
 <details>
-<summary>BibTeX</summary>
+<summary>📋 BibTeX</summary>
 
 ```bibtex
 @article{liang2026sscvs,
@@ -133,13 +137,13 @@ If you use PIAD in your research, please cite our AAAI 2027 paper.
 
 </details>
 
-### Image-guided robotic catheterization
+### 🤖 Image-guided robotic catheterization
 
 [Hierarchical Learning Framework for Task-Level Autonomous Intraoperative Image-Guided Robotic Catheterization With In Vivo Validation](https://doi.org/10.1109/TRO.2026.3747246)  
-*IEEE Transactions on Robotics*
+📰 *IEEE Transactions on Robotics*
 
 <details>
-<summary>BibTeX</summary>
+<summary>📋 BibTeX</summary>
 
 ```bibtex
 @article{yao2026catheterization,
@@ -159,13 +163,13 @@ If you use PIAD in your research, please cite our AAAI 2027 paper.
 
 </details>
 
-### Embodied intelligence in endovascular robotics
+### 🧠 Embodied intelligence in endovascular robotics
 
 [Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions](https://doi.org/10.1109/RBME.2025.3641383)  
-*IEEE Reviews in Biomedical Engineering*
+📰 *IEEE Reviews in Biomedical Engineering*
 
 <details>
-<summary>BibTeX</summary>
+<summary>📋 BibTeX</summary>
 
 ```bibtex
 @article{yao2026embodied,
