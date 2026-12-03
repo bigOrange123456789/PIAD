@@ -6,8 +6,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AAAI-2027-blue" alt="AAAI 2027">
-  <a href="https://ieeexplore.ieee.org/abstract/document/11094108"><img src="https://img.shields.io/badge/Baseline-DeNVeR%20(CVPR%202025)-green" alt="Baseline"></a>
-  <a href="https://ieeexplore.ieee.org/document/11488688"><img src="https://img.shields.io/badge/Segmentation-SSCVS%20(JBHI)-orange" alt="SSCVS"></a>
 </p>
 
 <p align="center">
