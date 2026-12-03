@@ -1,22 +1,20 @@
-<h1 align="center">PIAD</h1>
+<h1 align="center">
+  PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography&nbsp;Videos
+</h1>
 
-<p align="center">
-  <strong>Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers<br>
-  in X-ray Coronary Angiography Videos</strong><br>
-  <em>AAAI 2027</em>
-</p>
-
-<!-- [**📖 Paper**]((https://ieeexplore.ieee.org/document/11488688)) -->
+<p align="center"><strong>AAAI 2027 · Research code</strong></p>
 
 <p align="center">
   Shuang Liang<sup>1</sup> · Zhicheng Liu<sup>1</sup> · Chunyi Yang<sup>1</sup> ·
-  Tianliang Yao<sup>2</sup> · Yu Wang<sup>1</sup> · Peng Qi<sup>2,3✉</sup>
+  Tianliang Yao<sup>2,3</sup> · Yu Wang<sup>1</sup> · Peng Qi<sup>2,*</sup>
 </p>
 
 <p align="center">
   <a href="#overview">Overview</a> ·
   <a href="#downloads">Downloads</a> ·
   <a href="#usage">Usage</a> ·
+  <a href="#cite-piad">Cite PIAD</a> ·
+  <a href="#related-publications-in-this-series">Related papers</a> ·
   <a href="#contact">Contact</a>
 </p>
 
@@ -24,10 +22,10 @@
 <summary>Author affiliations</summary>
 
 1. School of Computer Science and Technology, Tongji University, Shanghai 200092, China.
-2. Department of Control Science and Engineering, College of Electronics and Information Engineering, and the Shanghai Institute of Intelligent Science and Technology, Tongji University, Shanghai 200092, China.
-3. State Key Laboratory of Cardiovascular Diseases and Medical Innovation Center, Shanghai East Hospital, School of Medicine, Tongji University, Shanghai 200092, China.
+2. Department of Control Science and Engineering, College of Electronic and Information Engineering, and Shanghai Institute of Intelligent Science and Technology, Tongji University, Shanghai 200092, China.
+3. Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong SAR 999077, China.
 
-✉ Peng Qi is the corresponding author.
+<sup>*</sup> Correspondence to Peng Qi at [pqi@tongji.edu.cn](mailto:pqi@tongji.edu.cn).
 
 </details>
 
@@ -84,6 +82,10 @@ python -m analysis.ana3
 
 PIAD uses [*DeNVeR: Deformable Neural Vessel Representations for Unsupervised Video Vessel Segmentation*](https://ieeexplore.ieee.org/abstract/document/11094108) (CVPR 2025) as its baseline.
 
+## Future work
+
+We will continue to update PIAD.
+
 ## Contact
 
 For questions or suggestions, email **Tianliang Yao** at [tlyao@link.cuhk.edu.hk](mailto:tlyao@link.cuhk.edu.hk).
@@ -110,7 +112,7 @@ If you use PIAD in your research, please cite our AAAI 2027 paper.
 ### Coronary vessel segmentation
 
 [Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning](https://ieeexplore.ieee.org/document/11488688)  
-Shuang Liang et al. · *IEEE Journal of Biomedical and Health Informatics* · 2026, early access, pp. 1–11.
+*IEEE Journal of Biomedical and Health Informatics*
 
 <details>
 <summary>BibTeX</summary>
@@ -134,7 +136,7 @@ Shuang Liang et al. · *IEEE Journal of Biomedical and Health Informatics* · 20
 ### Image-guided robotic catheterization
 
 [Hierarchical Learning Framework for Task-Level Autonomous Intraoperative Image-Guided Robotic Catheterization With In Vivo Validation](https://doi.org/10.1109/TRO.2026.3747246)  
-Tianliang Yao et al. · *IEEE Transactions on Robotics* · 2026, vol. 42, pp. 4320–4339.
+*IEEE Transactions on Robotics*
 
 <details>
 <summary>BibTeX</summary>
@@ -160,7 +162,7 @@ Tianliang Yao et al. · *IEEE Transactions on Robotics* · 2026, vol. 42, pp. 43
 ### Embodied intelligence in endovascular robotics
 
 [Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions](https://doi.org/10.1109/RBME.2025.3641383)  
-Tianliang Yao et al. · *IEEE Reviews in Biomedical Engineering* · 2026, vol. 19, pp. 248–266.
+*IEEE Reviews in Biomedical Engineering*
 
 <details>
 <summary>BibTeX</summary>
