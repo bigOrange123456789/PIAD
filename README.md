@@ -84,10 +84,6 @@ python -m analysis.ana3
 
 PIAD uses [*DeNVeR: Deformable Neural Vessel Representations for Unsupervised Video Vessel Segmentation*](https://ieeexplore.ieee.org/abstract/document/11094108) (CVPR 2025) as its baseline.
 
-## Future work
-
-We will continue to update PIAD.
-
 ## Contact
 
 For questions or suggestions, email **Tianliang Yao** at [tlyao@link.cuhk.edu.hk](mailto:tlyao@link.cuhk.edu.hk).
