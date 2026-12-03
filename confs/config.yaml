@@ -1,0 +1,18 @@
+defaults:
+    - data: custom
+    - model: deform
+    - train
+    - _self_
+    - newConfig
+
+n_layers: 2
+resume: True
+preload: True
+log_root: log/outputs
+log_root_old2: ../DeNVeR_out/outputs
+log_root_old: outputs
+exp_name: init_model 
+
+hydra:
+    run:
+        dir: ${log_root}/dev/${data.type}-${data.seq}-gap${data.flow_gap}-${n_layers}l/{exp_name}
